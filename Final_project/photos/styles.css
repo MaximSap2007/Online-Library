@@ -1,0 +1,127 @@
+:root {
+    --bg-color: #fafafa;
+    --text-main: #222222;
+    --text-muted: #666666;
+    --border-color: #eaeaea;
+    --accent: #000000;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 16px 0;
+    letter-spacing: -0.5px;
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+h1 {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+ol {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+li {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.author-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.author-header b {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.author-header a {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.author-header a:hover {
+    text-decoration: underline;
+}
+
+.author-genre {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+img {
+    border-radius: 8px;
+    display: block;
+    border: 1px solid var(--border-color);
+    object-fit: cover;
+}
+.btn-buy {
+    display: inline-block;       
+    background-color: var(--accent);
+    color: #ffffff !important;   
+    text-decoration: none !important;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-buy:hover {
+    background-color: #333333;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
